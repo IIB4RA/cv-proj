@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & environment variables
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints & outputs (optional: keep if you want clean diffs)
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Datasets, heavy raw files, and metadata caches
+data/raw/
+data/processed/
+data/external/
+*.arrow
+*.parquet
+*.bin
+*.pt
+*.pth
+*.onnx
+*.h5
+*.zip
+*.tar
+*.tar.gz
+
+# Generated reports, plots, and model checkpoints
+outputs/
+runs/
+checkpoints/
+wandb/
+mlruns/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
