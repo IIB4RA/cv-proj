@@ -1,0 +1,382 @@
+{
+    "1": {
+        "original_label": "acanthaster planci",
+        "ReefVision_category": "Other"
+    },
+    "2": {
+        "original_label": "acropora alive",
+        "ReefVision_category": "Healthy"
+    },
+    "3": {
+        "original_label": "acropora bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "4": {
+        "original_label": "acropora dead",
+        "ReefVision_category": "Dead"
+    },
+    "5": {
+        "original_label": "algae covered brain coral",
+        "ReefVision_category": "Other"
+    },
+    "6": {
+        "original_label": "algae covered branching coral",
+        "ReefVision_category": "Other"
+    },
+    "7": {
+        "original_label": "algae covered lobophylliidae",
+        "ReefVision_category": "Other"
+    },
+    "8": {
+        "original_label": "algae covered massive coral",
+        "ReefVision_category": "Other"
+    },
+    "9": {
+        "original_label": "algae covered pocillopora",
+        "ReefVision_category": "Other"
+    },
+    "10": {
+        "original_label": "algae covered porites",
+        "ReefVision_category": "Other"
+    },
+    "11": {
+        "original_label": "algae covered substrate",
+        "ReefVision_category": "Other"
+    },
+    "12": {
+        "original_label": "algae covered table acropora",
+        "ReefVision_category": "Other"
+    },
+    "13": {
+        "original_label": "anemone",
+        "ReefVision_category": "Other"
+    },
+    "14": {
+        "original_label": "background",
+        "ReefVision_category": "Other"
+    },
+    "15": {
+        "original_label": "brain coral alive",
+        "ReefVision_category": "Healthy"
+    },
+    "16": {
+        "original_label": "brain coral bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "17": {
+        "original_label": "brain coral dead",
+        "ReefVision_category": "Dead"
+    },
+    "18": {
+        "original_label": "branching coral alive",
+        "ReefVision_category": "Healthy"
+    },
+    "19": {
+        "original_label": "branching coral bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "20": {
+        "original_label": "branching coral dead",
+        "ReefVision_category": "Dead"
+    },
+    "21": {
+        "original_label": "cirrhipathes",
+        "ReefVision_category": "Other"
+    },
+    "22": {
+        "original_label": "dark",
+        "ReefVision_category": "Other"
+    },
+    "23": {
+        "original_label": "dead giant clam",
+        "ReefVision_category": "Other"
+    },
+    "24": {
+        "original_label": "feather worm",
+        "ReefVision_category": "Other"
+    },
+    "25": {
+        "original_label": "fish",
+        "ReefVision_category": "Other"
+    },
+    "26": {
+        "original_label": "fungiidae alive",
+        "ReefVision_category": "Healthy"
+    },
+    "27": {
+        "original_label": "fungiidae bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "28": {
+        "original_label": "fungiidae dead",
+        "ReefVision_category": "Dead"
+    },
+    "29": {
+        "original_label": "galaxea alive",
+        "ReefVision_category": "Healthy"
+    },
+    "30": {
+        "original_label": "galaxea bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "31": {
+        "original_label": "galaxea dead",
+        "ReefVision_category": "Dead"
+    },
+    "32": {
+        "original_label": "giant clam",
+        "ReefVision_category": "Other"
+    },
+    "33": {
+        "original_label": "goniopora alive",
+        "ReefVision_category": "Healthy"
+    },
+    "34": {
+        "original_label": "goniopora dead",
+        "ReefVision_category": "Dead"
+    },
+    "35": {
+        "original_label": "hard coral alive",
+        "ReefVision_category": "Healthy"
+    },
+    "36": {
+        "original_label": "hard coral bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "37": {
+        "original_label": "hard coral dead",
+        "ReefVision_category": "Dead"
+    },
+    "38": {
+        "original_label": "hard substrate",
+        "ReefVision_category": "Other"
+    },
+    "39": {
+        "original_label": "human",
+        "ReefVision_category": "Other"
+    },
+    "40": {
+        "original_label": "human-made structure",
+        "ReefVision_category": "Other"
+    },
+    "41": {
+        "original_label": "leather coral alive",
+        "ReefVision_category": "Healthy"
+    },
+    "42": {
+        "original_label": "lobophylliidae alive",
+        "ReefVision_category": "Healthy"
+    },
+    "43": {
+        "original_label": "lobophylliidae bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "44": {
+        "original_label": "lobophylliidae dead",
+        "ReefVision_category": "Dead"
+    },
+    "45": {
+        "original_label": "massive alive",
+        "ReefVision_category": "Healthy"
+    },
+    "46": {
+        "original_label": "massive bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "47": {
+        "original_label": "massive dead",
+        "ReefVision_category": "Dead"
+    },
+    "48": {
+        "original_label": "meandering coral alive",
+        "ReefVision_category": "Healthy"
+    },
+    "49": {
+        "original_label": "meandering coral bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "50": {
+        "original_label": "meandering coral dead",
+        "ReefVision_category": "Dead"
+    },
+    "51": {
+        "original_label": "millepora",
+        "ReefVision_category": "Other"
+    },
+    "52": {
+        "original_label": "millepora bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "53": {
+        "original_label": "millepora dead",
+        "ReefVision_category": "Dead"
+    },
+    "54": {
+        "original_label": "nephtheidae alive",
+        "ReefVision_category": "Healthy"
+    },
+    "55": {
+        "original_label": "other animal",
+        "ReefVision_category": "Other"
+    },
+    "56": {
+        "original_label": "other coral alive",
+        "ReefVision_category": "Healthy"
+    },
+    "57": {
+        "original_label": "other coral bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "58": {
+        "original_label": "other coral dead",
+        "ReefVision_category": "Dead"
+    },
+    "59": {
+        "original_label": "pavona alive",
+        "ReefVision_category": "Healthy"
+    },
+    "60": {
+        "original_label": "pavona bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "61": {
+        "original_label": "pavona dead",
+        "ReefVision_category": "Dead"
+    },
+    "62": {
+        "original_label": "pocillopora alive",
+        "ReefVision_category": "Healthy"
+    },
+    "63": {
+        "original_label": "pocillopora bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "64": {
+        "original_label": "pocillopora dead",
+        "ReefVision_category": "Dead"
+    },
+    "65": {
+        "original_label": "porites alive",
+        "ReefVision_category": "Healthy"
+    },
+    "66": {
+        "original_label": "porites bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "67": {
+        "original_label": "porites dead",
+        "ReefVision_category": "Dead"
+    },
+    "68": {
+        "original_label": "rubble",
+        "ReefVision_category": "Other"
+    },
+    "69": {
+        "original_label": "sand",
+        "ReefVision_category": "Other"
+    },
+    "70": {
+        "original_label": "sea cucumber",
+        "ReefVision_category": "Other"
+    },
+    "71": {
+        "original_label": "sea urchin",
+        "ReefVision_category": "Other"
+    },
+    "72": {
+        "original_label": "seagrass",
+        "ReefVision_category": "Other"
+    },
+    "73": {
+        "original_label": "seriatopora alive",
+        "ReefVision_category": "Healthy"
+    },
+    "74": {
+        "original_label": "seriatopora bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "75": {
+        "original_label": "seriatopora dead",
+        "ReefVision_category": "Dead"
+    },
+    "76": {
+        "original_label": "soft coral (malacalcyonacea) alive",
+        "ReefVision_category": "Healthy"
+    },
+    "77": {
+        "original_label": "soft coral (malacalcyonacea) bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "78": {
+        "original_label": "sponge",
+        "ReefVision_category": "Other"
+    },
+    "79": {
+        "original_label": "stylophora alive",
+        "ReefVision_category": "Healthy"
+    },
+    "80": {
+        "original_label": "stylophora bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "81": {
+        "original_label": "stylophora dead",
+        "ReefVision_category": "Dead"
+    },
+    "82": {
+        "original_label": "table acropora alive",
+        "ReefVision_category": "Healthy"
+    },
+    "83": {
+        "original_label": "table acropora bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "84": {
+        "original_label": "table acropora dead",
+        "ReefVision_category": "Dead"
+    },
+    "85": {
+        "original_label": "thin plate/encrusting coral alive",
+        "ReefVision_category": "Healthy"
+    },
+    "86": {
+        "original_label": "thin plate/encrusting coral bleached",
+        "ReefVision_category": "Bleached"
+    },
+    "87": {
+        "original_label": "thin plate/encrusting coral dead",
+        "ReefVision_category": "Dead"
+    },
+    "88": {
+        "original_label": "transect line",
+        "ReefVision_category": "Other"
+    },
+    "89": {
+        "original_label": "transect tools",
+        "ReefVision_category": "Other"
+    },
+    "90": {
+        "original_label": "trash",
+        "ReefVision_category": "Other"
+    },
+    "91": {
+        "original_label": "turbinaria",
+        "ReefVision_category": "Other"
+    },
+    "92": {
+        "original_label": "turbinaria dead",
+        "ReefVision_category": "Dead"
+    },
+    "93": {
+        "original_label": "water column",
+        "ReefVision_category": "Other"
+    },
+    "94": {
+        "original_label": "water surface",
+        "ReefVision_category": "Other"
+    },
+    "95": {
+        "original_label": "xeniidae alive",
+        "ReefVision_category": "Healthy"
+    }
+}

@@ -1,0 +1,286 @@
+original_id,original_label,split,image_occurrences
+1,acanthaster planci,train,69
+2,acropora alive,train,563
+3,acropora bleached,train,20
+4,acropora dead,train,68
+5,algae covered brain coral,train,5
+6,algae covered branching coral,train,35
+7,algae covered lobophylliidae,train,2
+8,algae covered massive coral,train,23
+9,algae covered pocillopora,train,34
+10,algae covered porites,train,18
+11,algae covered substrate,train,893
+12,algae covered table acropora,train,99
+13,anemone,train,42
+14,background,train,1641
+15,brain coral alive,train,281
+16,brain coral bleached,train,10
+17,brain coral dead,train,57
+18,branching coral alive,train,751
+19,branching coral bleached,train,85
+20,branching coral dead,train,707
+21,cirrhipathes,train,27
+22,dark,train,1667
+23,dead giant clam,train,56
+24,feather worm,train,28
+25,fish,train,1621
+26,fungiidae alive,train,64
+27,fungiidae bleached,train,4
+28,fungiidae dead,train,4
+29,galaxea alive,train,127
+30,galaxea bleached,train,4
+31,galaxea dead,train,34
+32,giant clam,train,76
+33,goniopora alive,train,38
+34,goniopora dead,train,20
+35,hard coral alive,train,484
+36,hard coral bleached,train,61
+37,hard coral dead,train,82
+38,hard substrate,train,1681
+39,human,train,149
+40,human-made structure,train,50
+41,leather coral alive,train,49
+42,lobophylliidae alive,train,362
+43,lobophylliidae bleached,train,6
+44,lobophylliidae dead,train,128
+45,massive alive,train,1168
+46,massive bleached,train,57
+47,massive dead,train,601
+48,meandering coral alive,train,105
+49,meandering coral bleached,train,2
+50,meandering coral dead,train,16
+51,millepora,train,104
+52,millepora bleached,train,2
+53,millepora dead,train,12
+54,nephtheidae alive,train,43
+55,other animal,train,55
+56,other coral alive,train,120
+57,other coral bleached,train,62
+58,other coral dead,train,56
+59,pavona alive,train,70
+60,pavona bleached,train,1
+61,pavona dead,train,3
+62,pocillopora alive,train,583
+63,pocillopora bleached,train,115
+64,pocillopora dead,train,214
+65,porites alive,train,901
+66,porites bleached,train,31
+67,porites dead,train,452
+68,rubble,train,962
+69,sand,train,1060
+70,sea cucumber,train,102
+71,sea urchin,train,100
+72,seagrass,train,32
+73,seriatopora alive,train,28
+74,seriatopora bleached,train,1
+75,seriatopora dead,train,1
+76,soft coral (malacalcyonacea) alive,train,68
+77,soft coral (malacalcyonacea) bleached,train,41
+78,sponge,train,310
+79,stylophora alive,train,331
+80,stylophora bleached,train,15
+81,stylophora dead,train,22
+82,table acropora alive,train,315
+83,table acropora bleached,train,51
+84,table acropora dead,train,215
+85,thin plate/encrusting coral alive,train,516
+86,thin plate/encrusting coral bleached,train,15
+87,thin plate/encrusting coral dead,train,103
+88,transect line,train,822
+89,transect tools,train,208
+90,trash,train,49
+91,turbinaria,train,44
+92,turbinaria dead,train,1
+93,water column,train,725
+94,water surface,train,53
+95,xeniidae alive,train,217
+1,acanthaster planci,validation,3
+2,acropora alive,validation,50
+3,acropora bleached,validation,3
+4,acropora dead,validation,20
+5,algae covered brain coral,validation,0
+6,algae covered branching coral,validation,3
+7,algae covered lobophylliidae,validation,0
+8,algae covered massive coral,validation,2
+9,algae covered pocillopora,validation,1
+10,algae covered porites,validation,1
+11,algae covered substrate,validation,35
+12,algae covered table acropora,validation,1
+13,anemone,validation,2
+14,background,validation,164
+15,brain coral alive,validation,8
+16,brain coral bleached,validation,5
+17,brain coral dead,validation,9
+18,branching coral alive,validation,34
+19,branching coral bleached,validation,17
+20,branching coral dead,validation,87
+21,cirrhipathes,validation,5
+22,dark,validation,154
+23,dead giant clam,validation,11
+24,feather worm,validation,2
+25,fish,validation,155
+26,fungiidae alive,validation,5
+27,fungiidae bleached,validation,1
+28,fungiidae dead,validation,0
+29,galaxea alive,validation,3
+30,galaxea bleached,validation,2
+31,galaxea dead,validation,5
+32,giant clam,validation,32
+33,goniopora alive,validation,3
+34,goniopora dead,validation,1
+35,hard coral alive,validation,15
+36,hard coral bleached,validation,15
+37,hard coral dead,validation,10
+38,hard substrate,validation,163
+39,human,validation,14
+40,human-made structure,validation,3
+41,leather coral alive,validation,19
+42,lobophylliidae alive,validation,30
+43,lobophylliidae bleached,validation,0
+44,lobophylliidae dead,validation,14
+45,massive alive,validation,95
+46,massive bleached,validation,19
+47,massive dead,validation,62
+48,meandering coral alive,validation,0
+49,meandering coral bleached,validation,0
+50,meandering coral dead,validation,2
+51,millepora,validation,7
+52,millepora bleached,validation,0
+53,millepora dead,validation,3
+54,nephtheidae alive,validation,1
+55,other animal,validation,1
+56,other coral alive,validation,2
+57,other coral bleached,validation,2
+58,other coral dead,validation,0
+59,pavona alive,validation,2
+60,pavona bleached,validation,1
+61,pavona dead,validation,0
+62,pocillopora alive,validation,54
+63,pocillopora bleached,validation,3
+64,pocillopora dead,validation,31
+65,porites alive,validation,71
+66,porites bleached,validation,15
+67,porites dead,validation,37
+68,rubble,validation,95
+69,sand,validation,104
+70,sea cucumber,validation,6
+71,sea urchin,validation,1
+72,seagrass,validation,0
+73,seriatopora alive,validation,15
+74,seriatopora bleached,validation,0
+75,seriatopora dead,validation,0
+76,soft coral (malacalcyonacea) alive,validation,2
+77,soft coral (malacalcyonacea) bleached,validation,1
+78,sponge,validation,21
+79,stylophora alive,validation,11
+80,stylophora bleached,validation,0
+81,stylophora dead,validation,6
+82,table acropora alive,validation,14
+83,table acropora bleached,validation,5
+84,table acropora dead,validation,19
+85,thin plate/encrusting coral alive,validation,31
+86,thin plate/encrusting coral bleached,validation,12
+87,thin plate/encrusting coral dead,validation,32
+88,transect line,validation,120
+89,transect tools,validation,36
+90,trash,validation,2
+91,turbinaria,validation,0
+92,turbinaria dead,validation,0
+93,water column,validation,42
+94,water surface,validation,2
+95,xeniidae alive,validation,49
+1,acanthaster planci,test,22
+2,acropora alive,test,102
+3,acropora bleached,test,4
+4,acropora dead,test,13
+5,algae covered brain coral,test,5
+6,algae covered branching coral,test,23
+7,algae covered lobophylliidae,test,0
+8,algae covered massive coral,test,26
+9,algae covered pocillopora,test,11
+10,algae covered porites,test,4
+11,algae covered substrate,test,244
+12,algae covered table acropora,test,6
+13,anemone,test,20
+14,background,test,426
+15,brain coral alive,test,106
+16,brain coral bleached,test,13
+17,brain coral dead,test,25
+18,branching coral alive,test,171
+19,branching coral bleached,test,17
+20,branching coral dead,test,196
+21,cirrhipathes,test,3
+22,dark,test,417
+23,dead giant clam,test,10
+24,feather worm,test,8
+25,fish,test,419
+26,fungiidae alive,test,7
+27,fungiidae bleached,test,0
+28,fungiidae dead,test,0
+29,galaxea alive,test,125
+30,galaxea bleached,test,8
+31,galaxea dead,test,53
+32,giant clam,test,29
+33,goniopora alive,test,5
+34,goniopora dead,test,0
+35,hard coral alive,test,101
+36,hard coral bleached,test,23
+37,hard coral dead,test,15
+38,hard substrate,test,439
+39,human,test,21
+40,human-made structure,test,2
+41,leather coral alive,test,22
+42,lobophylliidae alive,test,128
+43,lobophylliidae bleached,test,10
+44,lobophylliidae dead,test,62
+45,massive alive,test,284
+46,massive bleached,test,39
+47,massive dead,test,192
+48,meandering coral alive,test,30
+49,meandering coral bleached,test,1
+50,meandering coral dead,test,10
+51,millepora,test,62
+52,millepora bleached,test,0
+53,millepora dead,test,2
+54,nephtheidae alive,test,5
+55,other animal,test,12
+56,other coral alive,test,36
+57,other coral bleached,test,6
+58,other coral dead,test,26
+59,pavona alive,test,0
+60,pavona bleached,test,0
+61,pavona dead,test,0
+62,pocillopora alive,test,179
+63,pocillopora bleached,test,30
+64,pocillopora dead,test,75
+65,porites alive,test,161
+66,porites bleached,test,21
+67,porites dead,test,82
+68,rubble,test,240
+69,sand,test,272
+70,sea cucumber,test,22
+71,sea urchin,test,72
+72,seagrass,test,8
+73,seriatopora alive,test,0
+74,seriatopora bleached,test,0
+75,seriatopora dead,test,0
+76,soft coral (malacalcyonacea) alive,test,5
+77,soft coral (malacalcyonacea) bleached,test,7
+78,sponge,test,80
+79,stylophora alive,test,68
+80,stylophora bleached,test,4
+81,stylophora dead,test,6
+82,table acropora alive,test,15
+83,table acropora bleached,test,2
+84,table acropora dead,test,14
+85,thin plate/encrusting coral alive,test,109
+86,thin plate/encrusting coral bleached,test,3
+87,thin plate/encrusting coral dead,test,16
+88,transect line,test,275
+89,transect tools,test,79
+90,trash,test,61
+91,turbinaria,test,21
+92,turbinaria dead,test,2
+93,water column,test,160
+94,water surface,test,6
+95,xeniidae alive,test,97
