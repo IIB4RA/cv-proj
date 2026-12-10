@@ -32,7 +32,6 @@ data/external/
 *.tar.gz
 
 # Generated reports, plots, and model checkpoints
-outputs/
 runs/
 checkpoints/
 wandb/
@@ -43,3 +42,5 @@ mlruns/
 Thumbs.db
 .vscode/
 .idea/
+
+outputs/*/validation/
