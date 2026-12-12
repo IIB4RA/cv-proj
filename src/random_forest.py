@@ -554,11 +554,12 @@ def evaluate(root):
                 if completed(i):
                     continue
 
+                # End-to-end time: decode + resize + preprocess + features + prediction
+                start = time.perf_counter()
+
                 image, mask = prepare_sample(
                     sample
                 )
-
-                start = time.perf_counter()
 
                 prediction = predict_mask(
                     model,
