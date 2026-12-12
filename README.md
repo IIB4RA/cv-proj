@@ -1,12 +1,5 @@
 # ReefVision: Coral Reef Health Segmentation
 
-Computer Vision 1905322, The University of Jordan, First Semester 2026–2027
-**CV Team ReefVision:** Albara Ismail (0231580), Suhaib Al Halahla (0236401), Leen Abdel Rahman (0233010), Mera Musallam (0235733)
-
-ReefVision takes a single underwater reef image, segments it into four coral health categories (Healthy, Bleached, Dead, Algae-covered) plus Non-coral, and reports the percentage of the image covered by each category.
-
-This README describes the repository as submitted for **Stage 3: prepared data and working baseline**.
-
 ---
 
 ## 1. Stage 3 results (validation, 170 images)
