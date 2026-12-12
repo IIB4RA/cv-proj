@@ -6,6 +6,6 @@
     "n_validation_images": 170,
     "mIoU5": 0.1834348446804357,
     "Mean_Dice": 0.27381898161835316,
-    "seconds_per_image": 0.282476773529387,
+    "seconds_per_image": 0.32569449941181705,
     "healthy_coverage_error_pp": 9.88732415334733
 }
