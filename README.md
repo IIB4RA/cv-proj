@@ -152,11 +152,13 @@ Requires the forest trained above in `outputs/rf_repro/`. Open `notebooks/rf_pri
 ```bash
 python src/evaluation.py --pred-dir outputs/kmeans/validation --output-dir outputs/evaluation/kmeans
 python src/evaluation.py --pred-dir outputs/rf_repro/validation --output-dir outputs/evaluation/random_forest
+python src/evaluation.py --pred-dir outputs/rf_prior/validation --output-dir outputs/evaluation/rf_prior
 python src/coverage.py   --pred-dir outputs/kmeans/validation --output-dir outputs/coverage/kmeans
 python src/coverage.py   --pred-dir outputs/rf_repro/validation --output-dir outputs/coverage/random_forest
+python src/coverage.py   --pred-dir outputs/rf_prior/validation --output-dir outputs/coverage/rf_prior
 ```
 
-The evaluator reproduces the scores reported by each method (K-Means 0.2207, Random Forest 0.1834).
+The evaluator reproduces the scores reported by each method (K-Means 0.2207, Random Forest 0.1834, Random Forest + prior 0.2303).
 
 ---
 
