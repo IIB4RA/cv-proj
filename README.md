@@ -14,7 +14,7 @@ All numbers come from the files in `outputs/` and can be reproduced with the com
 
 - **mIoU₅** is the mean intersection over union over the five categories; unlabeled pixels are ignored.
 - A trivial predictor that labels every pixel Non-coral scores 0.155.
-- Times are end to end (read + preprocessing + method), averaged over 20 validation images on a laptop CPU (Intel Core, 16 threads).
+- Times are end to end (read + preprocessing + method), averaged over 20 validation images on a laptop CPU (Intel Core i7-13620H, 10 cores, 16 threads).
 - **The test split has not been used.** It is reserved for the final evaluation in Stage 5.
 
 ---
