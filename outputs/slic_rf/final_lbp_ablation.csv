@@ -1,0 +1,3 @@
+n_segments,compactness,lbp_radius,n_estimators,max_depth,seed,use_lbp,max_per_class,class_weight,n_validation_images,mIoU5,Mean_Dice,seconds_per_image,healthy_coverage_error_pp,Experiment
+1000,20,1,100,20,42,True,100000,balanced,170,0.27997127409050404,0.395884053927461,1.4710349589292866,10.971335072611012,With LBP
+1000,20,1,100,20,42,False,100000,balanced,170,0.2689937779764724,0.3811317376440829,1.3688318625001128,11.229989042936015,Without LBP

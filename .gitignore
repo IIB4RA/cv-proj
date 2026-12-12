@@ -1,9 +1,9 @@
-# Byte-compiled / optimized / DLL files
+# Python cache
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Virtual environments & environment variables
+# Virtual environments and secrets
 .venv/
 venv/
 env/
@@ -12,14 +12,15 @@ ENV/
 .env.*
 !.env.example
 
-# Jupyter Notebook checkpoints & outputs (optional: keep if you want clean diffs)
+# Jupyter
 .ipynb_checkpoints/
-*/.ipynb_checkpoints/
 
-# Datasets, heavy raw files, and metadata caches
+# Dataset files
 data/raw/
 data/processed/
 data/external/
+
+# Large data and model files
 *.arrow
 *.parquet
 *.bin
@@ -31,14 +32,22 @@ data/external/
 *.tar
 *.tar.gz
 
-# Generated reports, plots, and model checkpoints
-outputs/
+# Model checkpoints and experiment tracking
+models/
 runs/
 checkpoints/
 wandb/
 mlruns/
 
-# OS & editor files
+# Large generated intermediate outputs
+outputs/*_reproduction/
+outputs/coverage/*/comparisons/
+outputs/coverage/*/overlays/
+outputs/coverage/*/segmentation_masks/
+outputs/coverage/*_contact_sheet.png
+outputs/*/validation/
+
+# OS and editor files
 .DS_Store
 Thumbs.db
 .vscode/

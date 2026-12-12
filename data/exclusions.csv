@@ -1,0 +1,2 @@
+image_id,split,action,reason,kept_instead
+test_0377,test,excluded from evaluation,exact duplicate image of test_0323; masks disagree on 19.8% of pixels,test_0323

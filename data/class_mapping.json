@@ -1,382 +1,477 @@
 {
     "1": {
         "original_label": "acanthaster planci",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "2": {
         "original_label": "acropora alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "3": {
         "original_label": "acropora bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "4": {
         "original_label": "acropora dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "5": {
         "original_label": "algae covered brain coral",
-        "ReefVision_category": "Other"
+        "Health_category": "Algae-covered",
+        "mapping_rule": "algae-covered coral (health state)"
     },
     "6": {
         "original_label": "algae covered branching coral",
-        "ReefVision_category": "Other"
+        "Health_category": "Algae-covered",
+        "mapping_rule": "algae-covered coral (health state)"
     },
     "7": {
         "original_label": "algae covered lobophylliidae",
-        "ReefVision_category": "Other"
+        "Health_category": "Algae-covered",
+        "mapping_rule": "algae-covered coral (health state)"
     },
     "8": {
         "original_label": "algae covered massive coral",
-        "ReefVision_category": "Other"
+        "Health_category": "Algae-covered",
+        "mapping_rule": "algae-covered coral (health state)"
     },
     "9": {
         "original_label": "algae covered pocillopora",
-        "ReefVision_category": "Other"
+        "Health_category": "Algae-covered",
+        "mapping_rule": "algae-covered coral (health state)"
     },
     "10": {
         "original_label": "algae covered porites",
-        "ReefVision_category": "Other"
+        "Health_category": "Algae-covered",
+        "mapping_rule": "algae-covered coral (health state)"
     },
     "11": {
         "original_label": "algae covered substrate",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "12": {
         "original_label": "algae covered table acropora",
-        "ReefVision_category": "Other"
+        "Health_category": "Algae-covered",
+        "mapping_rule": "algae-covered coral (health state)"
     },
     "13": {
         "original_label": "anemone",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "14": {
         "original_label": "background",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "15": {
         "original_label": "brain coral alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "16": {
         "original_label": "brain coral bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "17": {
         "original_label": "brain coral dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "18": {
         "original_label": "branching coral alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "19": {
         "original_label": "branching coral bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "20": {
         "original_label": "branching coral dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "21": {
         "original_label": "cirrhipathes",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "22": {
         "original_label": "dark",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "23": {
         "original_label": "dead giant clam",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "24": {
         "original_label": "feather worm",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "25": {
         "original_label": "fish",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "26": {
         "original_label": "fungiidae alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "27": {
         "original_label": "fungiidae bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "28": {
         "original_label": "fungiidae dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "29": {
         "original_label": "galaxea alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "30": {
         "original_label": "galaxea bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "31": {
         "original_label": "galaxea dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "32": {
         "original_label": "giant clam",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "33": {
         "original_label": "goniopora alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "34": {
         "original_label": "goniopora dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "35": {
         "original_label": "hard coral alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "36": {
         "original_label": "hard coral bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "37": {
         "original_label": "hard coral dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "38": {
         "original_label": "hard substrate",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "39": {
         "original_label": "human",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "40": {
         "original_label": "human-made structure",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "41": {
         "original_label": "leather coral alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "42": {
         "original_label": "lobophylliidae alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "43": {
         "original_label": "lobophylliidae bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "44": {
         "original_label": "lobophylliidae dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "45": {
         "original_label": "massive alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "46": {
         "original_label": "massive bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "47": {
         "original_label": "massive dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "48": {
         "original_label": "meandering coral alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "49": {
         "original_label": "meandering coral bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "50": {
         "original_label": "meandering coral dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "51": {
         "original_label": "millepora",
-        "ReefVision_category": "Other"
+        "Health_category": "Healthy",
+        "mapping_rule": "living coral taxon without 'alive' suffix"
     },
     "52": {
         "original_label": "millepora bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "53": {
         "original_label": "millepora dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "54": {
         "original_label": "nephtheidae alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "55": {
         "original_label": "other animal",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "56": {
         "original_label": "other coral alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "57": {
         "original_label": "other coral bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "58": {
         "original_label": "other coral dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "59": {
         "original_label": "pavona alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "60": {
         "original_label": "pavona bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "61": {
         "original_label": "pavona dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "62": {
         "original_label": "pocillopora alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "63": {
         "original_label": "pocillopora bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "64": {
         "original_label": "pocillopora dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "65": {
         "original_label": "porites alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "66": {
         "original_label": "porites bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "67": {
         "original_label": "porites dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "68": {
         "original_label": "rubble",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "69": {
         "original_label": "sand",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "70": {
         "original_label": "sea cucumber",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "71": {
         "original_label": "sea urchin",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "72": {
         "original_label": "seagrass",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "73": {
         "original_label": "seriatopora alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "74": {
         "original_label": "seriatopora bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "75": {
         "original_label": "seriatopora dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "76": {
         "original_label": "soft coral (malacalcyonacea) alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "77": {
         "original_label": "soft coral (malacalcyonacea) bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "78": {
         "original_label": "sponge",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "79": {
         "original_label": "stylophora alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "80": {
         "original_label": "stylophora bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "81": {
         "original_label": "stylophora dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "82": {
         "original_label": "table acropora alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "83": {
         "original_label": "table acropora bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "84": {
         "original_label": "table acropora dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "85": {
         "original_label": "thin plate/encrusting coral alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     },
     "86": {
         "original_label": "thin plate/encrusting coral bleached",
-        "ReefVision_category": "Bleached"
+        "Health_category": "Bleached",
+        "mapping_rule": "health-state suffix 'bleached'"
     },
     "87": {
         "original_label": "thin plate/encrusting coral dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "88": {
         "original_label": "transect line",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "89": {
         "original_label": "transect tools",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "90": {
         "original_label": "trash",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "91": {
         "original_label": "turbinaria",
-        "ReefVision_category": "Other"
+        "Health_category": "Healthy",
+        "mapping_rule": "living coral taxon without 'alive' suffix"
     },
     "92": {
         "original_label": "turbinaria dead",
-        "ReefVision_category": "Dead"
+        "Health_category": "Dead",
+        "mapping_rule": "health-state suffix 'dead'"
     },
     "93": {
         "original_label": "water column",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "94": {
         "original_label": "water surface",
-        "ReefVision_category": "Other"
+        "Health_category": "Non-coral",
+        "mapping_rule": "not a coral health state"
     },
     "95": {
         "original_label": "xeniidae alive",
-        "ReefVision_category": "Healthy"
+        "Health_category": "Healthy",
+        "mapping_rule": "health-state suffix 'alive'"
     }
 }
