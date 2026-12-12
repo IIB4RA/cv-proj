@@ -56,3 +56,5 @@ outputs/rf_repro/training_blocks/
 *.joblib
 outputs/deeplab/
 notebooks/deeplab_trial.ipynb
+
+submission/
