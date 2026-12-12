@@ -160,10 +160,3 @@ The evaluator reproduces the scores reported by each method (K-Means 0.2207, Ran
 - **Not in Git:** `data/processed/` (images), `models/`, prediction-mask folders and large caches (see `.gitignore`).
 - **Branches:** each member works on their own branch and merges into `main` when their part runs.
 
----
-
-## 7. References and assistance
-
-- J. Sauder et al., "Coralscapes V2: Panoptic and fine-grained visual scene understanding in coral reefs," arXiv:2609.12826, 2026.
-- Libraries: OpenCV, scikit-learn, scikit-image, NumPy, pandas, Hugging Face `datasets`.
-- Reused code: none. A generative AI assistant (Claude, Anthropic) helped draft and review code and documentation; every result was run and checked by the team.
