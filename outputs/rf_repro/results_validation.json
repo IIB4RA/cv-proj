@@ -1,0 +1,11 @@
+{
+    "n_estimators": 50,
+    "max_depth": 12,
+    "lbp_radius": 1,
+    "seed": 42,
+    "n_validation_images": 170,
+    "mIoU5": 0.1834348446804357,
+    "Mean_Dice": 0.27381898161835316,
+    "seconds_per_image": 0.282476773529387,
+    "healthy_coverage_error_pp": 9.88732415334733
+}
