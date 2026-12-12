@@ -1,0 +1,23 @@
+{
+  "model": "rf_50_12 (Suhaib), unchanged",
+  "alpha": 0.5,
+  "pi_train": {
+    "Healthy": 0.20223,
+    "Bleached": 0.20223,
+    "Dead": 0.20223,
+    "Algae-covered": 0.19107,
+    "Non-coral": 0.20223
+  },
+  "pi_real_train_masks": {
+    "Healthy": 0.23795,
+    "Bleached": 0.00878,
+    "Dead": 0.04331,
+    "Algae-covered": 0.00866,
+    "Non-coral": 0.7013
+  },
+  "n_validation_images": 170,
+  "mIoU5": 0.23027962744528435,
+  "mIoU5_without_correction": 0.1834348446804357,
+  "seconds_per_image_end_to_end": 0.36503671058824905,
+  "device": "Intel Core i7-14700KF (CPU)"
+}
