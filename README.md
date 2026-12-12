@@ -34,6 +34,9 @@ cv-proj/
 ├── src/
 │   ├── manifest.py                     load_manifest(), label mapping (categories 0-4, 255 = unlabeled)
 │   ├── preprocess.py                   shared loading and preprocessing, load_sample()
+│   ├── show_samples.py                 grid of validation images, preprocessed versions and category masks
+│   ├── compare_color.py                plain gray-world vs gain caps vs CLAHE on four validation images
+│   ├── kmeans_predict.py               Baseline B: masks from the trained K-Means model (no retraining)
 │   ├── random_forest.py                Baseline A: per-pixel Random Forest
 │   ├── evaluation.py                   shared metrics: confusion matrix, IoU, Dice, mIoU5
 │   ├── coverage.py                     coverage per category, coverage error, comparison figures
@@ -49,9 +52,9 @@ cv-proj/
 
 | Part | Owner |
 |---|---|
-| Data inspection, mapping, manifest, shared preprocessing (`01_dataset_exploration_fixed.ipynb`, `manifest.py`, `preprocess.py`, `prepare_data.py`) | Leen Abdel Rahman |
+| Data inspection, mapping, manifest, shared preprocessing (`01_dataset_exploration_fixed.ipynb`, `manifest.py`, `preprocess.py`, `show_samples.py`, `compare_color.py`, `prepare_data.py`) | Leen Abdel Rahman |
 | Baseline A, Random Forest (`random_forest.py`) | Suhaib Al Halahla |
-| Baseline B, K-Means (`kmeans_baseline.ipynb`); prior correction (`rf_prior_correction.ipynb`); repository integration | Albara Ismail |
+| Baseline B, K-Means (`kmeans_baseline.ipynb`, `kmeans_predict.py`); prior correction (`rf_prior_correction.ipynb`); repository integration | Albara Ismail |
 | Evaluation and coverage (`evaluation.py`, `coverage.py`) | Mera Musallam |
 
 ---
@@ -105,6 +108,8 @@ Run every command **from the repository root**. Notebooks are run with *Run All*
 ```bash
 python src/manifest.py          # split sizes and example label mappings
 python src/preprocess.py        # shapes, valid labels, saves outputs/plots/preprocess_check.png
+python src/show_samples.py      # saves outputs/plots/samples_validation.png
+python src/compare_color.py     # saves outputs/plots/color_compare.png
 python src/evaluation.py --test # unit tests of IoU / Dice
 python src/coverage.py --test   # unit test of coverage
 ```
@@ -118,6 +123,16 @@ It fits K-Means on training pixels only, compares 28 settings (sampling × k × 
 - `outputs/kmeans/results_validation.json` — chosen setting (balanced sampling, k = 96, majority vote), mIoU₅, time
 - `outputs/kmeans/scores_validation.csv`, `confusion_validation.png`, `examples/`
 - `outputs/kmeans/validation/` — predicted masks (values 0–4; not in Git)
+- `models/kmeans_baseline.joblib` — the trained model (not in Git; created by the notebook)
+
+To segment new images with the saved model, without opening the notebook or retraining:
+
+```bash
+python src/kmeans_predict.py --images photo1.jpg photo2.png --output outputs/kmeans_predict
+python src/kmeans_predict.py --split validation --output outputs/kmeans_predict
+```
+
+It applies the same preprocessing, clusters and morphology as the notebook and saves 1024×512 masks with values 0–4. On the 170 validation images its masks are identical, pixel for pixel, to the notebook's.
 
 ### Baseline A: Random Forest
 
