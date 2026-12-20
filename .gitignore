@@ -43,3 +43,5 @@ mlruns/
 Thumbs.db
 .vscode/
 .idea/
+
+models/
