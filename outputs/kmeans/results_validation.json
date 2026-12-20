@@ -1,0 +1,11 @@
+{
+  "sampling": "balanced",
+  "n_train_pixels": 1604348,
+  "k": 96,
+  "vote": "majority",
+  "morph_kernel": 5,
+  "n_validation_images": 170,
+  "mIoU5": 0.22070694371717478,
+  "seconds_per_image_end_to_end": 0.08917041705882345,
+  "device": "Intel Core i7-14700KF (CPU)"
+}

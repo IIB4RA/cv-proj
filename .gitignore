@@ -32,7 +32,6 @@ data/external/
 *.tar.gz
 
 # Generated reports, plots, and model checkpoints
-outputs/
 runs/
 checkpoints/
 wandb/
@@ -43,5 +42,19 @@ mlruns/
 Thumbs.db
 .vscode/
 .idea/
-
+data/processed/
 models/
+outputs/*/validation/
+__pycache__/
+.ipynb_checkpoints/
+
+outputs/coverage/*/overlays/
+outputs/coverage/*/segmentation_masks/
+outputs/coverage/*/comparisons/
+outputs/rf_repro/candidates/
+outputs/rf_repro/training_blocks/
+*.joblib
+outputs/deeplab/
+notebooks/deeplab_trial.ipynb
+
+submission/
