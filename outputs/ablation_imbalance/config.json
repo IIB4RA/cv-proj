@@ -1,0 +1,27 @@
+{
+  "fixed": {
+    "n_segments": 1000,
+    "compactness": 20,
+    "features": "Lab + HSV means/stds + LBP histogram (r=1)",
+    "n_estimators": 100,
+    "max_depth": 20,
+    "seed": 42,
+    "max_per_class": 100000,
+    "training_regions": 294689,
+    "validation_images": 170
+  },
+  "changed": {
+    "A": "class_weight=None",
+    "B": "class_weight='balanced'",
+    "C": "class_weight='balanced' + prior correction, alpha=0.0 = best mIoU5 (grid [0, 0.25, 0.5, 0.75, 1])",
+    "C'": "same as C with alpha=1.0 = lowest healthy coverage error"
+  },
+  "real_share": {
+    "Healthy": 0.2335,
+    "Bleached": 0.0082,
+    "Dead": 0.0421,
+    "Algae-covered": 0.008,
+    "Non-coral": 0.7082
+  },
+  "device": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel"
+}
