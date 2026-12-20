@@ -8,7 +8,7 @@ from skimage.segmentation import slic
 from skimage.feature import local_binary_pattern
 from sklearn.ensemble import RandomForestClassifier
 
-from preprocess import to_lab, to_hsv
+from .preprocess import to_lab, to_hsv
 
 
 # 1. SLIC Superpixel Segmentation
@@ -205,15 +205,15 @@ from pathlib import Path
 from datasets import load_dataset
 from tqdm.auto import tqdm
 
-from manifest import CATEGORIES, load_manifest
+from .manifest import CATEGORIES, load_manifest
 
-from preprocess import (
+from .preprocess import (
     resize_image,
     resize_mask,
     preprocess
 )
 
-from manifest import mask_to_categories
+from .manifest import mask_to_categories
 
 
 DATASET = "josauder/coralscapesV2"
