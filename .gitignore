@@ -54,7 +54,13 @@ outputs/coverage/*/comparisons/
 outputs/rf_repro/candidates/
 outputs/rf_repro/training_blocks/
 *.joblib
-outputs/deeplab/
-notebooks/deeplab_trial.ipynb
 
 submission/
+
+# temporary caches from robustness runs (never commit)
+outputs/**/cache_*/
+
+
+# DeepLab: only the trial + TTA summary go to Git (Stage 4)
+outputs/deeplab_tta/*/
+outputs/coverage/deeplab/
