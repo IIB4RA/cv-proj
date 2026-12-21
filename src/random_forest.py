@@ -15,13 +15,13 @@ from sklearn.ensemble import RandomForestClassifier
 from skimage.feature import local_binary_pattern
 from tqdm.auto import tqdm
 
-from .manifest import (
+from manifest import (
     CATEGORIES,
     load_manifest,
     mask_to_categories
 )
 
-from .preprocess import (
+from preprocess import (
     resize_image,
     resize_mask,
     preprocess,

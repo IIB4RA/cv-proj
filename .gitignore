@@ -58,3 +58,6 @@ outputs/deeplab/
 notebooks/deeplab_trial.ipynb
 
 submission/
+
+outputs/*/cache_*/
+*.npz

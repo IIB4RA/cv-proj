@@ -2,7 +2,7 @@
 import cv2
 import numpy as np
 
-from .manifest import PROJECT_ROOT, mask_to_categories, load_manifest
+from manifest import PROJECT_ROOT, mask_to_categories, load_manifest
 
 import matplotlib.pyplot as plt
 
