@@ -180,7 +180,8 @@ def predict_mask(
     n_segments=1000,
     compactness=10,
     lbp_radius=1,
-    use_lbp=True
+    use_lbp=True,
+    dead_threshold=None
 ):
 
     segments = create_superpixels(
@@ -196,7 +197,50 @@ def predict_mask(
         use_lbp
     )
 
-    predictions = model.predict(X)
+    # Original prediction: Baseline
+    if dead_threshold is None:
+        predictions = model.predict(X)
+
+    else:
+        if not 0 < dead_threshold < 1:
+            raise ValueError(
+                "dead_threshold must be between 0 and 1"
+            )
+
+        probabilities = model.predict_proba(X)
+
+        classes = np.asarray(model.classes_)
+
+        dead_indices = np.where(classes == 2)[0]
+
+        if len(dead_indices) != 1:
+            raise ValueError(
+                "Model must contain class 2 (Dead)"
+            )
+
+        dead_index = dead_indices[0]
+
+        # Highest probability among all classes
+        predictions = classes[
+            probabilities.argmax(axis=1)
+        ].copy()
+
+        # Dead probability
+        dead_mask = (
+            probabilities[:, dead_index] >= dead_threshold
+        )
+
+        # Select the best non-Dead class
+        non_dead_indices = np.where(classes != 2)[0]
+
+        non_dead_predictions = classes[
+            non_dead_indices[
+                probabilities[:, non_dead_indices].argmax(axis=1)
+            ]
+        ]
+
+        predictions[~dead_mask] = non_dead_predictions[~dead_mask]
+        predictions[dead_mask] = 2
 
     return predictions[segments].astype(np.uint8)
 
@@ -406,7 +450,7 @@ def collect_training_regions(
     return X_all[ids], y_all[ids]
 
 
-def evaluate_model(model, config, output_dir):
+def evaluate_model(model, config, output_dir, dead_threshold=None):
 
     import pandas as pd
     import json
@@ -482,7 +526,8 @@ def evaluate_model(model, config, output_dir):
                 n_segments=config["n_segments"],
                 compactness=config["compactness"],
                 lbp_radius=config["lbp_radius"],
-                use_lbp=config["use_lbp"]
+                use_lbp=config["use_lbp"],
+                dead_threshold=dead_threshold
             )
 
             elapsed = time.perf_counter() - start
@@ -599,6 +644,7 @@ def evaluate_model(model, config, output_dir):
 
     results = {
         **config,
+        "dead_threshold": dead_threshold,
         "n_validation_images": total,
         "mIoU5": float(np.mean(iou)),
         "Mean_Dice": float(np.mean(dice)),
@@ -636,6 +682,22 @@ def main():
 
     parser = argparse.ArgumentParser(description=main.__doc__)
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument(
+        '--dead-threshold',
+        type=float,
+        default=None
+    )
+
+    parser.add_argument(
+        '--predict-only',
+        action='store_true'
+    )
+
+    parser.add_argument(
+        '--model-path',
+        type=Path,
+        default=None
+    )
     parser.add_argument('--experiment', default='all', choices=[
         'all', 'slic_1000_c10', 'slic_1000_c10_balanced',
         'slic_1000_c10_no_lbp', 'slic_500_c10_balanced',
@@ -651,6 +713,58 @@ def main():
         ('slic_1000_c20_balanced', 1000, 20, 100, 20, 'balanced', True),
         ('slic_1000_c20_no_lbp', 1000, 20, 100, 20, 'balanced', False),
     ]
+        # Evaluate an existing model without retraining
+    if args.predict_only:
+
+        if args.model_path is None:
+            parser.error(
+                "--model-path is required with --predict-only"
+            )
+
+        if args.experiment == "all":
+            parser.error(
+                "Choose one experiment with --predict-only"
+            )
+
+        if args.dead_threshold is None:
+            parser.error(
+                "--dead-threshold is required with --predict-only"
+            )
+
+        if not 0 < args.dead_threshold < 1:
+            parser.error(
+                "--dead-threshold must be between 0 and 1"
+            )
+
+        if not args.model_path.exists():
+            parser.error("Model file does not exist")
+
+        config_path = args.model_path.parent / "config.json"
+
+        if not config_path.exists():
+            parser.error("Model config.json does not exist")
+
+        config = json.loads(
+            config_path.read_text()
+        )
+
+        model = joblib.load(args.model_path)
+
+        print("Loaded existing model:", args.model_path)
+        print("Dead threshold:", args.dead_threshold)
+        print("Training skipped.")
+
+        scores, results = evaluate_model(
+            model,
+            config,
+            root,
+            dead_threshold=args.dead_threshold
+        )
+
+        print(scores.to_string(index=False))
+        print(json.dumps(results, indent=4))
+
+        return
     for name, n, c, trees, depth, weights, lbp in specs:
         if args.experiment not in ('all', name):
             continue
