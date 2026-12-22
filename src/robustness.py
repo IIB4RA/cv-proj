@@ -14,11 +14,11 @@ import pandas as pd
 
 from tqdm.auto import tqdm
 
-from .manifest import PROJECT_ROOT, CATEGORIES, IGNORE_INDEX, load_manifest, mask_to_categories
-from .preprocess import load_image, load_mask, resize_image, resize_mask, preprocess, to_lab, to_hsv
+from manifest import PROJECT_ROOT, CATEGORIES, IGNORE_INDEX, load_manifest, mask_to_categories
+from preprocess import load_image, load_mask, resize_image, resize_mask, preprocess, to_lab, to_hsv
 
-from .random_forest import extract_features
-from .slic_rf import create_superpixels, extract_region_features
+from random_forest import extract_features
+from slic_rf import create_superpixels, extract_region_features
 
 
 N = len(CATEGORIES)
