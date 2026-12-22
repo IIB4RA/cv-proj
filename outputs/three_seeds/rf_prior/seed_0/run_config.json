@@ -1,0 +1,28 @@
+{
+  "method": "rf_prior",
+  "seed": 0,
+  "identity": {
+    "fingerprint": "f4634a320ef5b007e52c606cd5f81b99a0207ee6454dac083e260afc8ec777bb",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.1",
+      "scikit-image": "0.26.0",
+      "joblib": "1.6.0",
+      "opencv": "5.0.0"
+    },
+    "data": {
+      "dataset": "josauder/coralscapesV2",
+      "revision": "not recorded (PNGs exported in Stage 3 by scripts/prepare_data.py)",
+      "config": "default"
+    }
+  },
+  "config": {
+    "n_estimators": 50,
+    "max_depth": 12,
+    "lbp_radius": 1,
+    "max_per_image": 500,
+    "max_per_class": 100000,
+    "alpha": 0.5
+  }
+}

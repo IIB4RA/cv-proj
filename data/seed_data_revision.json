@@ -1,0 +1,5 @@
+{
+  "dataset": "josauder/coralscapesV2",
+  "revision": "not recorded (PNGs exported in Stage 3 by scripts/prepare_data.py)",
+  "config": "default"
+}
