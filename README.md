@@ -10,13 +10,13 @@ All Stage 4 numbers are on the **170 validation images**, from the files in `out
 
 | Method | Key settings | mIoU₅ | Healthy | Bleached | Dead | Algae | Non-coral | Healthy coverage error | Images < 5 pp | Time / image |
 |---|---|---|---|---|---|---|---|---|---|---|
-| K-Means (Baseline B) | Lab, k = 96, balanced sampling | 22.1 | 24.4 | 13.8 | 5.9 | 0.0 | 66.3 | 18.5 pp | 14% | 0.09 s |
-| Random Forest (Baseline A) | Lab + HSV + LBP pixels | 18.3 | 21.9 | 6.5 | 11.0 | 0.2 | 52.1 | 9.9 pp | 34% | 0.33 s |
-| RF + prior correction | α = 0.5 | 23.0 | 26.3 | 14.6 | 0.0 | 0.1 | 74.1 | 12.8 pp | 29% | 0.50 s |
-| **SLIC + RF (improvement)** | 1,000 regions, compactness 20, balanced weights | **28.0** | 26.6 | 22.4 | 24.0 | 0.3 | 66.7 | 11.0 pp | 29% | 0.43 s |
-| DeepLabV3+ (deep reference) | ResNet-50, TTA (6 views) | 48.0 | 64.6 | 48.8 | 35.5 | 2.0 | 88.9 | 2.7 pp | 81% | 0.11 s (GPU) |
+| K-Means (Baseline B) | Lab, k = 96, balanced sampling | 22.1 | 24.4 | 13.8 | 5.9 | 0.0 | 66.3 | 18.5 pp | 14% | 0.12 s |
+| Random Forest (Baseline A) | Lab + HSV + LBP pixels | 18.3 | 21.9 | 6.5 | 11.0 | 0.2 | 52.1 | 9.9 pp | 34% | 0.47 s |
+| RF + prior correction | α = 0.5 | 23.0 | 26.3 | 14.6 | 0.0 | 0.1 | 74.1 | 12.8 pp | 29% | 0.52 s |
+| **SLIC + RF (improvement)** | 1,000 regions, compactness 20, balanced weights | **28.0** | 26.6 | 22.4 | 24.0 | 0.3 | 66.7 | 11.0 pp | 29% | 0.57 s |
+| DeepLabV3+ (deep reference) | ResNet-50, TTA (6 views) | 48.0 | 64.6 | 48.8 | 35.5 | 2.0 | 88.9 | 2.7 pp | 81% | 4.79 s (CPU) / 0.11 s (GPU) |
 
-- IoU in %. Classical times are end to end (read + preprocessing + method) on an Intel Core i7-14700KF CPU; DeepLab on an RTX 3060 GPU.
+- IoU in %. Times are end to end (read + preprocessing + method), mean of 20 validation images on the Stage 3 laptop CPU (Intel Core i7-13620H), measured with `python src/time_all.py --label laptop-i7-13620H` (`outputs/timing/stage4_laptop-i7-13620H.csv`; run by Leen). DeepLab: 0.88 s on that CPU without TTA, 4.79 s with TTA, 0.11 s on an RTX 3060 GPU.
 - Gap closed by SLIC: G = (28.0 − 23.0) / (48.0 − 23.0) = **20%** (target 25%).
 - Controlled comparisons, robustness checks and failure cases: see the Stage 4 report and the folders below.
 
