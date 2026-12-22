@@ -1,0 +1,2 @@
+Experiment,n_segments,compactness,lbp_radius,n_estimators,max_depth,seed,use_lbp,max_per_class,class_weight,n_validation_images,mIoU5,Mean_Dice,seconds_per_image,healthy_coverage_error_pp
+slic_1000_c20_balanced,1000,20,1,100,20,42,True,100000,balanced,170,0.27997127409050404,0.395884053927461,0.42754113588233755,10.971335072611012
