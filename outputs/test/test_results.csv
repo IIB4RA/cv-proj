@@ -1,0 +1,5 @@
+method,mIoU5,Healthy,Bleached,Dead,Algae-covered,Non-coral,coverage error (pp),images within 5 pp (%)
+kmeans,17.94,20.97,6.28,3.17,0.0,59.29,23.29,10.17
+rf_prior,20.19,23.47,7.03,0.07,0.59,69.78,17.26,15.89
+slic_rf,18.72,23.78,10.2,6.68,0.73,52.2,14.08,27.54
+deeplab_tta,48.78,69.47,60.54,22.34,2.62,88.9,2.18,88.35

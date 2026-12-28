@@ -1,0 +1,6 @@
+{
+  "best_baseline": 20.19,
+  "slic_rf": 18.72,
+  "deeplab_tta": 48.78,
+  "G_percent": -5.141657922350481
+}
