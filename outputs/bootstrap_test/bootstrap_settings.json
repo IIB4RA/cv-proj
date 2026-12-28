@@ -1,0 +1,9 @@
+{
+    "description": "test, 472 images",
+    "n_images": 472,
+    "bootstrap_rounds": 2000,
+    "seed": 0,
+    "interval": "95% percentile",
+    "reference": "RF + prior",
+    "resampling": "images, with replacement, same draws for every method"
+}
