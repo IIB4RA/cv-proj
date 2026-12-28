@@ -14,11 +14,11 @@ import pandas as pd
 
 from tqdm.auto import tqdm
 
-from .manifest import PROJECT_ROOT, CATEGORIES, IGNORE_INDEX, load_manifest, mask_to_categories
-from .preprocess import load_image, load_mask, resize_image, resize_mask, preprocess, to_lab, to_hsv
+from manifest import PROJECT_ROOT, CATEGORIES, IGNORE_INDEX, load_manifest, mask_to_categories
+from preprocess import load_image, load_mask, resize_image, resize_mask, preprocess, to_lab, to_hsv
 
-from .random_forest import extract_features
-from .slic_rf import create_superpixels, extract_region_features
+from random_forest import extract_features
+from slic_rf import create_superpixels, extract_region_features
 
 
 N = len(CATEGORIES)
@@ -155,7 +155,7 @@ def aggregate(methods, rows, cache_dir):
     return df
 
 
-def save_chart(df, out_path):
+def save_chart(df, out_path, split="validation"):
     fig, axes = plt.subplots(1, 2, figsize=(11, 4), sharey=True)
     panels = [("darkness", "Darkness (pixel values multiplied by)", DARK_FACTORS),
               ("blur", "Gaussian blur (sigma in pixels)", BLUR_SIGMAS)]
@@ -170,7 +170,7 @@ def save_chart(df, out_path):
         ax.set_title(title)
         ax.set_xlabel("severity (mild to strong)")
         ax.grid(alpha=0.3)
-    axes[0].set_ylabel("mIoU5 (validation)")
+    axes[0].set_ylabel(f"mIoU5 ({split})")
     axes[0].legend()
     plt.tight_layout()
     plt.savefig(out_path, dpi=130)
@@ -208,6 +208,7 @@ def main():
                         help="folder containing slic_rf.joblib and config.json")
     parser.add_argument("--out", type=Path, default=PROJECT_ROOT / "outputs" / "robustness")
     parser.add_argument("--limit", type=int, default=None)
+    parser.add_argument("--split", choices=["validation", "test"], default="validation")
     args = parser.parse_args()
 
     def absolute(p):
@@ -226,7 +227,7 @@ def main():
     if not methods:
         parser.error("give at least one of --rf-model and --slic-dir")
 
-    rows = load_manifest("validation")
+    rows = load_manifest(args.split)
     if args.limit:
         rows = rows.iloc[np.linspace(0, len(rows) - 1, args.limit).astype(int)]
     rows = rows.reset_index(drop=True)
@@ -234,7 +235,7 @@ def main():
     out_dir = absolute(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     settings = {"conditions": CONDITIONS, "methods": sources, "slic_config": slic_cfg, "rf_prior_config": rf_cfg,
-                "split": "validation", "n_images": len(rows),
+                "split": args.split, "n_images": len(rows),
                 "degradation_stage": "after resize to 1024x512, before gray-world and CLAHE",
                 "random_seed": "none (all steps deterministic)"}
     tag = hashlib.md5(json.dumps(settings, sort_keys=True, default=str).encode()).hexdigest()[:8]
@@ -244,7 +245,7 @@ def main():
     run(methods, rows, cache_dir)
     df = aggregate(methods, rows, cache_dir)
     df.to_csv(out_dir / "robustness_results.csv", index=False)
-    save_chart(df, out_dir / "robustness_chart.png")
+    save_chart(df, out_dir / "robustness_chart.png", split=args.split)
     save_examples(rows.iloc[len(rows) // 2], out_dir / "robustness_examples.png")
 
     show = ["method", "condition", "mIoU5", "mIoU5_change", "mIoU5_retained_pct",
