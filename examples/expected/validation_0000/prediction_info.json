@@ -1,0 +1,58 @@
+{
+  "method": "slic_rf",
+  "configuration": {
+    "n_segments": 1000,
+    "compactness": 20,
+    "lbp_radius": 1,
+    "use_lbp": true,
+    "n_estimators": 100,
+    "max_depth": 20,
+    "class_weight": "balanced",
+    "max_per_class": 100000,
+    "seed": 42
+  },
+  "final_config_sha256": "a2df935cd57953193ad20b8d00c1ca0efe456a8237187f399ce3f27d22854b9e",
+  "frozen_on": "2026-12-28, before any test-set run",
+  "input_file": "validation_0000.png",
+  "input_sha256": "5b0ca5faba1785edf3ddf6ed31530b7ad344a73a498fe52eb1cdfd1a602adf69",
+  "model_file": "slic_rf.joblib",
+  "model_sha256": "5086420d6592e186546c0e6bad05b405de69431aa7c614eb7922926e5fc89b31",
+  "image_width": 1024,
+  "image_height": 512,
+  "coverage_denominator": "all 524288 predicted image pixels; no ground-truth mask required",
+  "palette_rgb": {
+    "Healthy": [
+      46,
+      204,
+      113
+    ],
+    "Bleached": [
+      236,
+      240,
+      241
+    ],
+    "Dead": [
+      139,
+      69,
+      19
+    ],
+    "Algae-covered": [
+      155,
+      89,
+      182
+    ],
+    "Non-coral": [
+      52,
+      152,
+      219
+    ]
+  },
+  "overlay_alpha_mask": 0.45,
+  "versions": {
+    "numpy": "2.5.4",
+    "scikit-learn": "1.7.1",
+    "scikit-image": "0.26.0",
+    "joblib": "1.6.0",
+    "opencv": "5.0.0"
+  }
+}
