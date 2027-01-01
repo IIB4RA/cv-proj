@@ -1,0 +1,69 @@
+{
+    "conditions": [
+        {
+            "name": "clean",
+            "kind": "clean",
+            "param": null
+        },
+        {
+            "name": "dark_0.7",
+            "kind": "darkness",
+            "param": 0.7
+        },
+        {
+            "name": "dark_0.5",
+            "kind": "darkness",
+            "param": 0.5
+        },
+        {
+            "name": "dark_0.3",
+            "kind": "darkness",
+            "param": 0.3
+        },
+        {
+            "name": "blur_1.0",
+            "kind": "blur",
+            "param": 1.0
+        },
+        {
+            "name": "blur_2.0",
+            "kind": "blur",
+            "param": 2.0
+        },
+        {
+            "name": "blur_4.0",
+            "kind": "blur",
+            "param": 4.0
+        }
+    ],
+    "methods": {
+        "rfprior": "C:\\Users\\NTC\\Desktop\\cv-proj\\models\\random_forest.joblib",
+        "slic": "C:\\Users\\NTC\\Desktop\\cv-proj\\models"
+    },
+    "slic_config": {
+        "n_segments": 1000,
+        "compactness": 20,
+        "lbp_radius": 1,
+        "n_estimators": 100,
+        "max_depth": 20,
+        "seed": 42,
+        "use_lbp": true,
+        "max_per_class": 100000,
+        "class_weight": "balanced"
+    },
+    "rf_prior_config": {
+        "alpha": 0.5,
+        "lbp_radius": 1,
+        "weights": [
+            1.0847,
+            0.2084,
+            0.4628,
+            0.2128,
+            1.8622
+        ]
+    },
+    "split": "validation",
+    "n_images": 170,
+    "degradation_stage": "after resize to 1024x512, before gray-world and CLAHE",
+    "random_seed": "none (all steps deterministic)"
+}

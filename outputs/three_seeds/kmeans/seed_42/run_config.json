@@ -1,0 +1,28 @@
+{
+  "method": "kmeans",
+  "seed": 42,
+  "identity": {
+    "fingerprint": "f4634a320ef5b007e52c606cd5f81b99a0207ee6454dac083e260afc8ec777bb",
+    "versions": {
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.7.1",
+      "scikit-image": "0.26.0",
+      "joblib": "1.6.0",
+      "opencv": "5.0.0"
+    },
+    "data": {
+      "dataset": "josauder/coralscapesV2",
+      "revision": "not recorded (PNGs exported in Stage 3 by scripts/prepare_data.py)",
+      "config": "default"
+    }
+  },
+  "config": {
+    "k": 96,
+    "sampling": "balanced",
+    "vote": "majority",
+    "morph_kernel": 5,
+    "batch_size": 8192,
+    "n_init": 5
+  }
+}

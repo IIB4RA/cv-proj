@@ -1,0 +1,7 @@
+method,seconds_per_image,max_seconds,n_images,machine,cpu
+K-Means,0.1151,0.1287,20,laptop-i7-13620H,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+Random Forest,0.4651,0.5038,20,laptop-i7-13620H,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+RF + prior,0.5219,0.6596,20,laptop-i7-13620H,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+SLIC + RF,0.5719,0.6054,20,laptop-i7-13620H,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+DeepLabV3+ (CPU),0.8841,0.9024,20,laptop-i7-13620H,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+DeepLabV3+ + TTA (CPU),4.7938,4.8463,20,laptop-i7-13620H,"Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"

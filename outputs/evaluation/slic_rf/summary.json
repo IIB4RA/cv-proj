@@ -1,0 +1,7 @@
+{
+    "mIoU_5": 0.27997127409050404,
+    "mDice_5": 0.395884053927461,
+    "total_valid_pixels": 77327329,
+    "split": "validation",
+    "n_images": 170
+}

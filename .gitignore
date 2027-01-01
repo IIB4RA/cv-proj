@@ -47,3 +47,20 @@ models/
 outputs/*/validation/
 __pycache__/
 .ipynb_checkpoints/
+
+outputs/coverage/*/overlays/
+outputs/coverage/*/segmentation_masks/
+outputs/coverage/*/comparisons/
+outputs/rf_repro/candidates/
+outputs/rf_repro/training_blocks/
+*.joblib
+
+submission/
+
+# temporary caches from robustness runs (never commit)
+outputs/**/cache_*/
+*.npz
+
+# DeepLab: only the trial + TTA summary go to Git (Stage 4)
+outputs/deeplab_tta/*/
+outputs/coverage/deeplab/

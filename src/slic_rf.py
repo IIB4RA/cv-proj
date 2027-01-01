@@ -472,9 +472,10 @@ def evaluate_model(model, config, output_dir):
             if completed(i):
                 continue
 
-            image, mask = prepare_sample(sample)
-
+            # End-to-end time: decode + resize + preprocess + SLIC + features + prediction
             start = time.perf_counter()
+
+            image, mask = prepare_sample(sample)
 
             prediction = predict_mask(
                 model,

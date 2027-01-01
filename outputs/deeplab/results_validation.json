@@ -1,0 +1,7 @@
+{
+  "best_epoch": 18,
+  "epochs": 20,
+  "n_validation_images": 170,
+  "mIoU5": 0.46972076532857726,
+  "cpu_seconds_per_image": 0.2916734300000826
+}

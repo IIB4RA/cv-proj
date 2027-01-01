@@ -1,0 +1,5 @@
+{
+  "model": "deeplab_best.pt (DeepLabV3+, ResNet-50)",
+  "TTA": "flip + scales",
+  "mIoU5": 0.47966079651975696
+}

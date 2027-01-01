@@ -1,0 +1,17 @@
+{
+    "n_segments": 1000,
+    "compactness": 20,
+    "lbp_radius": 1,
+    "n_estimators": 100,
+    "max_depth": 20,
+    "seed": 42,
+    "use_lbp": true,
+    "max_per_class": 100000,
+    "class_weight": "balanced",
+    "dead_threshold": 0.3,
+    "n_validation_images": 170,
+    "mIoU5": 0.27253669373608774,
+    "Mean_Dice": 0.38721096602450117,
+    "seconds_per_image": 0.5916098311764686,
+    "healthy_coverage_error_pp": 9.580354281342798
+}
